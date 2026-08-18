@@ -1,0 +1,22 @@
+TEMPLATE RIWAYAT STOK D-STOKIN
+===============================
+
+Sebelum mengisi file:
+1. Daftarkan barang pada menu Data Barang menggunakan SKU, nama barang, dan kategori.
+2. Gunakan SKU yang sama persis pada template transaksi.
+
+Struktur enam kolom:
+- Barang Masuk: SKU | Jumlah | Tanggal
+- Barang Keluar: SKU | Jumlah | Tanggal
+
+Aturan:
+- Tanggal menerima d-m-yyyy, dd-mm-yyyy, d/m/yyyy, atau dd/mm/yyyy. Excel boleh mengubah 05/01/2026 menjadi 5/1/2026 dan keduanya tetap diterima.
+- Jumlah wajib angka bulat lebih dari 0, contoh 10 atau 250.
+- Jangan gunakan 1.000, 2,5, Rp100, atau teks lainnya.
+- Salah satu bagian pada suatu baris boleh kosong seluruhnya.
+- Barang yang sama boleh muncul berkali-kali pada tanggal berbeda.
+- Banyak SKU berbeda boleh menggunakan tanggal yang sama.
+- Jangan menambah, menghapus, memindahkan, atau mengganti nama enam kolom template.
+- File maksimal 5 MB.
+
+Jika SKU tidak ditemukan, seluruh impor dibatalkan dan stok tidak berubah.
